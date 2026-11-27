@@ -1,5 +1,23 @@
 # yuhanbo-ai-auto
 
+Generate and save AI text and images inside Obsidian Desktop. Reuse prompt templates, include matching notes from an indexed collection, and run configured automation on a schedule.
+
+## Installation
+
+1. Use Obsidian Desktop 1.15.1 or later.
+2. In **Settings → Community plugins → Browse**, search for **yuhanbo-ai-auto** when it is listed. To install manually, download `main.js`, `manifest.json`, and `styles.css` from the same [GitHub release](https://github.com/yuhanbo758/obsidian-yuhanbo-ai-auto/releases).
+3. Put those files in `<vault configuration directory>/plugins/yuhanbo-ai-auto/` and enable the plugin in Community plugins. If upgrading from the older manual plugin with ID `obsidian-ai-auto`, back up its settings first and disable the old plugin.
+
+## Usage
+
+- In the plugin settings, choose a default model. Configure its provider credentials or sign in to Codex CLI or OpenCode CLI on your computer.
+- With a Markdown note open, use the command palette to find the plugin's direct-generation command. Enter a prompt, choose a model, and submit. The answer is written at the cursor. Selection commands can insert or replace a selected passage.
+- Configure a vault folder for prompt templates. Type `/` in the prompt box to select one. Type `@` to choose a note collection after building its index in the plugin settings.
+- Scheduled generation, SMTP notifications, and automatic indexing use an activation code. Manual generation and manual indexing remain available without activation. The plugin verifies codes offline.
+- When you choose an online provider, the prompt and relevant selected note content or attachments are sent to that provider. Credentials and activation codes are stored in the vault's plugin settings. The desktop CLI launchers access their local executables, configuration, and a temporary working directory.
+
+## 中文说明
+
 在 Obsidian 桌面端生成文本和图片，使用知识库检索笔记，并按时间自动生成内容。手动操作可直接使用，定时与后台自动化需要激活。
 
 ## 安装
