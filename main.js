@@ -2538,6 +2538,7 @@ var PromptModal = class extends obsidian.Modal {
   async generateContent() {
     const selectedText = this.editor.getSelection();
     const cursor = this.editor.getCursor("to");
+    const images = [];
     let loadingNotice = null;
     try {
       loadingNotice = new obsidian.Notice("正在生成内容...", 0);
@@ -2623,7 +2624,6 @@ ${fileContent}
         }
         const imageRegex = /!\[\[(.*?)\]\]/g;
         const imageMatches = contextContent.match(imageRegex);
-        var images = [];
         const sourcePath = this.app.workspace.getActiveFile()?.path || "";
         if (imageMatches) {
           for (const match of imageMatches) {
