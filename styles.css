@@ -1,0 +1,382 @@
+.prompt-modal input,
+.prompt-modal textarea,
+.prompt-modal select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    background-color: var(--background-primary);
+    color: var(--text-normal);
+}
+
+.prompt-modal select {
+    width: auto;
+    min-width: 200px;
+    margin-bottom: 12px;
+}
+
+.prompt-modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.prompt-modal button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--interactive-normal);
+    color: var(--text-normal);
+}
+
+.prompt-modal button.mod-cta {
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+}
+
+.prompt-modal button:hover {
+    background-color: var(--interactive-hover);
+}
+
+.prompt-modal button.mod-cta:hover {
+    background-color: var(--interactive-accent-hover);
+}
+
+.setting-item-description {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* 知识库列表样式 */
+.knowledge-base-list {
+    margin-top: 16px;
+}
+
+.knowledge-base-item {
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: var(--background-secondary);
+}
+
+.knowledge-base-item strong {
+    font-size: 16px;
+    color: var(--text-normal);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.kb-info {
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+.kb-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.kb-buttons button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    background-color: var(--interactive-normal);
+    color: var(--text-normal);
+    transition: background-color 0.2s;
+}
+
+.kb-buttons button:hover {
+    background-color: var(--interactive-hover);
+}
+
+.kb-buttons button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.setting-item-description ul {
+    margin-left: 20px;
+    list-style-type: disc;
+}
+
+.setting-item-description li {
+    margin: 4px 0;
+}
+
+.prompt-modal .template-separator {
+    margin: 12px 0;
+    border-top: 1px solid var(--background-modifier-border);
+}
+
+/* 模板搜索相关样式 */
+.template-list-container {
+    position: absolute;
+    z-index: 1000;
+    background-color: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    max-height: 300px;
+    overflow-y: auto;
+    width: 90%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    scroll-behavior: smooth;
+}
+
+.template-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.template-list-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.template-list-item:last-child {
+    border-bottom: none;
+}
+
+.template-list-item:hover {
+    background-color: var(--background-modifier-hover);
+}
+
+.template-title {
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: var(--text-normal);
+}
+
+.template-preview {
+    font-size: 0.9em;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 搜索输入框样式 */
+.prompt-modal input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    background-color: var(--background-primary);
+    color: var(--text-normal);
+    margin-bottom: 8px;
+}
+
+.prompt-modal input[type="text"]:focus {
+    outline: none;
+    border-color: var(--interactive-accent);
+}
+
+/* 添加选中项的样式 */
+.template-list-item.selected {
+    background-color: #0b3fa8;
+    color: #ffffff;
+}
+
+.ai-auto-suggest-modal .suggestion-item.is-selected {
+    background-color: #0b3fa8;
+    color: #ffffff;
+}
+
+.ai-auto-suggest-modal .suggestion-item.is-selected small {
+    color: #dbe7ff;
+}
+
+.prompt-input-help {
+    margin-top: -6px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* 添加定时任务相关样式 */
+.scheduled-tasks-list {
+    margin-top: 12px;
+}
+
+.scheduled-task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: var(--background-secondary);
+    border-radius: 4px;
+}
+
+.task-info {
+    flex-grow: 1;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.task-buttons button {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--interactive-normal);
+    color: var(--text-normal);
+}
+
+.task-buttons button:hover {
+    background-color: var(--interactive-hover);
+}
+
+.scheduled-task-modal input,
+.scheduled-task-modal select {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 8px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    background-color: var(--background-primary);
+    color: var(--text-normal);
+}
+
+.scheduled-task-modal label {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--text-normal);
+}
+
+/* 路径搜索结果样式 */
+.path-search-results {
+    position: absolute;
+    z-index: 1000;
+    background-color: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    max-height: 200px;
+    overflow-y: auto;
+    width: 90%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    scroll-behavior: smooth;
+}
+
+.path-search-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.path-search-item:last-child {
+    border-bottom: none;
+}
+
+.path-search-item:hover {
+    background-color: var(--background-modifier-hover);
+}
+
+.path-type-file::before {
+    content: "📄 ";
+}
+
+.path-type-folder::before {
+    content: "📁 ";
+}
+
+.scheduled-task-modal {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+/* 路径搜索结果选中项样式 */
+.path-search-item.selected {
+    background-color: #0b3fa8;
+    color: #ffffff;
+}
+
+/* 确保搜索结果容器有固定高度和滚动条 */
+.path-search-results {
+    max-height: 200px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+/* 快速生成设置相关样式 */
+.quick-generate-settings-list {
+    margin-top: 12px;
+}
+
+.quick-generate-setting-item {
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    background-color: var(--background-primary);
+}
+
+.setting-info {
+    margin-bottom: 8px;
+}
+
+.setting-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.quick-generate-modal {
+    margin-bottom: 16px;
+}
+
+.quick-generate-modal label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.quick-generate-modal input,
+.quick-generate-modal select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    background-color: var(--background-primary);
+    color: var(--text-normal);
+}
+
+/* 预览窗口样式 */
+.quick-generate-preview {
+    position: absolute;
+    background-color: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-top: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    color: var(--text-muted);
+    font-size: var(--font-text-size);
+    line-height: var(--line-height-text);
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-width: min(var(--line-width), 100%);
+    z-index: 1000;
+}
+
+.quick-generate-preview::before {
+    content: '按 Tab 插入内容，按其他键取消';
+    display: block;
+    font-size: 12px;
+    color: var(--text-faint);
+    border-bottom: 1px solid var(--background-modifier-border);
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+}
