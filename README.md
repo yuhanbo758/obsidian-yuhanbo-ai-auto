@@ -13,7 +13,7 @@ Generate and save AI text and images inside Obsidian Desktop. Reuse prompt templ
 - In the plugin settings, choose a default model. Configure its provider credentials or sign in to Codex CLI or OpenCode CLI on your computer.
 - With a Markdown note open, use the command palette to find the plugin's direct-generation command. Enter a prompt, choose a model, and submit. The answer is written at the cursor. Selection commands can insert or replace a selected passage.
 - Configure a vault folder for prompt templates. Type `/` in the prompt box to select one. Type `@` to choose a note collection after building its index in the plugin settings.
-- Scheduled generation, SMTP notifications, and automatic indexing use an activation code. Manual generation and manual indexing remain available without activation. The plugin verifies codes offline.
+- Scheduled generation, SMTP notifications, and automatic indexing use an activation code. Manual generation and manual indexing remain available without activation. To buy a code, select **购买激活码** (Purchase activation code) beside **激活** (Activate). The link opens the product page in your browser. Paste the code into the settings to verify it offline.
 - When you choose an online provider, the prompt and relevant selected note content or attachments are sent to that provider. Credentials and activation codes are stored in the vault's plugin settings. The desktop CLI launchers access their local executables, configuration, and a temporary working directory.
 
 ## 中文说明
@@ -40,6 +40,7 @@ Generate and save AI text and images inside Obsidian Desktop. Reuse prompt templ
 
 定时任务、任务邮件和知识库后台自动更新需要同一份激活码。在「设置 → yuhanbo-ai-auto → 自动化授权」输入并激活，原有定时任务和知识库配置即可按开关执行。移除本地激活码后，定时器立即停用，任务和知识库设置保留。已经发给供应商的请求可能仍然完成或计费。
 
+- 未激活时，点击「激活」右侧的「购买激活码」可在浏览器打开程序小店商品页。取得激活码后，回到插件设置粘贴并点击「激活」。
 - 手动文本、模板、图像及支持的媒体调用、知识库手动创建、更新和检索可以在未激活时使用。
 - 激活采用 Ed25519 离线验签，激活码适用于本插件的自动化功能。验证不需要账户、设备标识或授权服务器。当前激活码无设备绑定、有效期及远程撤销功能。请按购买或取得激活码时提供的说明保管和使用。
 - GitHub 的公开仓库提供可阅读的构建与发行附件，完整维护源码保存在私有仓库，可由授权的社区审核应用读取。软件发布和使用条款见 LICENSE。

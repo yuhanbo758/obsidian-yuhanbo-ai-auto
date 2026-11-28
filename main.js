@@ -3001,6 +3001,12 @@ var OpenRouterSettingTab = class extends obsidian.PluginSettingTab {
           button.setDisabled(false);
         }
       }));
+      activation.controlEl.createEl("a", {
+        cls: "external-link",
+        text: "购买激活码",
+        href: "https://app.notion.com/p/Obsidian-AI-Auto-4269b82ce22081f2a39ecc5f5634f767",
+        attr: { target: "_blank", rel: "noopener noreferrer" }
+      });
     }
     let bridgeToken = "";
     new obsidian.Setting(containerEl).setName("本地 HTTP 接口").setDesc(this.plugin.settings.localBridgeToken ? "已配置。客户端需提供 Bearer 令牌。" : "默认关闭。仅供本机受信任客户端使用。").addText((input) => {
